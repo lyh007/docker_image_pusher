@@ -1,1 +1,1 @@
-debian:bookworm-slim
+pgvector/pgvector:pg15
