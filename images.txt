@@ -1,1 +1,1 @@
-postgis:19-3.7
+postgis/postgis:19-3.7
