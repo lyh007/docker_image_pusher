@@ -1,1 +1,1 @@
-pgvector/pgvector:pg15
+postgis:19-3.7
